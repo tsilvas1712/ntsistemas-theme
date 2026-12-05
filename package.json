@@ -1,0 +1,42 @@
+{
+  "name": "ntsistemas-theme",
+  "displayName": "NT Sistemas Theme",
+  "description": "Tema dark baseado na identidade visual da NT Sistemas: slate profundo + indigo, com toques de Dracula, Omni e Rosé Pine.",
+  "version": "1.0.0",
+  "publisher": "tsilvas1712",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tsilvas1712/ntsistemas-theme.git"
+  },
+  "homepage": "https://github.com/tsilvas1712/ntsistemas-theme#readme",
+  "bugs": {
+    "url": "https://github.com/tsilvas1712/ntsistemas-theme/issues"
+  },
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "indigo",
+    "slate",
+    "ntsistemas"
+  ],
+  "galleryBanner": {
+    "color": "#0b1120",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "NT Sistemas Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ntsistemas-dark-color-theme.json"
+      }
+    ]
+  }
+}
